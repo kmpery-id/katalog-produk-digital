@@ -33,6 +33,8 @@ Pembeli komputer sering bingung membandingkan spesifikasi antar laptop, dan toko
 
 ## Tangkapan Layar
 
+### Katalog Publik
+
 | Detail & Spesifikasi | Bandingkan Produk |
 |---|---|
 | ![Detail](screenshots/detail.png) | ![Bandingkan](screenshots/compare.png) |
@@ -40,6 +42,18 @@ Pembeli komputer sering bingung membandingkan spesifikasi antar laptop, dan toko
 | Shorts (Video Produk) | Tampilan HP |
 |---|---|
 | ![Shorts](screenshots/shorts.png) | <img src="screenshots/mobile.png" width="260" alt="Tampilan HP"> |
+
+### Panel Pengelola
+
+![Dashboard pengelola](screenshots/admin-dashboard.png)
+
+| Import Master Produk (Excel) | Publikasi Produk |
+|---|---|
+| ![Import master](screenshots/admin-master.png) | ![Publikasi](screenshots/admin-publikasi.png) |
+
+| Definisi Spesifikasi per Kategori |
+|---|
+| ![Definisi spesifikasi](screenshots/admin-spesifikasi.png) |
 
 <sub>Data produk pada tangkapan layar adalah data uji coba; sebagian produk belum memiliki foto.</sub>
 
